@@ -7,7 +7,7 @@ anyhow = "1.0.104"
 gha = "0.1.8"
 gha_main = "0.0.5"
 glob = "0.3.3"
-itertools = "0.15.0"
+itertools = "0.16.0"
 paru = { git = "https://github.com/Morganamilo/paru", version = "2.1.0", features = ["generate"] }
 regex = "1.13.1"
 serde_json = "1.0.151"
